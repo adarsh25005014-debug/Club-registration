@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>College Club Registration Form</title>
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f2f2f2;
+    }
+    h1 {
+      text-align: center;
+      color: darkblue;
+    }
+    form {
+      background-color: white;
+      max-width: 500px;
+      margin: auto;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 6px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 8px 15px;
+      border: none;
+      background-color: lightblue;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: deepskyblue;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>College Club Registration Form</h1>
+
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+    <label for="roll">Roll Number:</label>
+    <input type="text" id="roll" name="roll" placeholder="Enter your roll number" required>
+
+    <label for="dept">Department:</label>
+    <input type="text" id="dept" name="dept" placeholder="Enter your department" required>
+
+    <label for="year">Year of Study:</label>
+    <select id="year" name="year" required>
+      <option value="">--Select Year--</option>
+      <option value="1st Year">1st Year</option>
+      <option value="2nd Year">2nd Year</option>
+      <option value="3rd Year">3rd Year</option>
+      <option value="4th Year">4th Year</option>
+    </select>
+
+    <label>Gender:</label>
+    <div class="radio-group">
+      <input type="radio" id="male" name="gender" value="Male" required> Male
+      <input type="radio" id="female" name="gender" value="Female"> Female
+    </div>
+<br>
+<br>
+
+    <label>Clubs Interested In:</label>
+    <div class="checkbox-group">
+      <input type="checkbox" id="music" name="club" value="Music Club"> Music Club<br>
+      <input type="checkbox" id="dance" name="club" value="Dance Club"> Dance Club<br>
+      <input type="checkbox" id="tech" name="club" value="Tech Club"> Tech Club<br>
+      <input type="checkbox" id="art" name="club" value="Art Club"> Art Club<br>
+      <input type="checkbox" id="sports" name="club" value="Sports Club"> Sports Club
+    </div>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <label for="contact">Contact Number:</label>
+    <input type="tel" id="contact" name="contact" placeholder="Enter your contact number" required>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="photo">Upload Profile Photo:</label>
+    <input type="file" id="photo" name="photo" accept="image/*">
+
+    <label for="reason">Short Description / Reason for Joining:</label>
+    <textarea id="reason" name="reason" rows="4" placeholder="Write a few lines..." required></textarea>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+
+</body>
+</html>
